@@ -1,0 +1,3 @@
+name = "dfdfy1-worker"
+main = "_worker明.js"
+compatibility_date = "2026-12-19"
